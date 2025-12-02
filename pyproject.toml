@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datasets"
+version = "0.0.1"
+dependencies = [
+    "pyarrow",
+]
+[project.optional-dependencies]
+test = [
+    "pytest",
+]
